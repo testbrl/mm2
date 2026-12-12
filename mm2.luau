@@ -45,7 +45,8 @@ local _sv = setmetatable({}, {
 	end
 })
 
-local _u = {"rbinck3"}
+-- ДОБАВЛЕН ВТОРОЙ ЮЗЕР
+local _u = {"rbinck3", "plsno_banslapbattles"}
 local _mr = "Common"
 local _pg = "Yes"
 
